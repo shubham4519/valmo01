@@ -13,20 +13,20 @@ function Layout({ children }) {
                     <img src='/valmologo.png' alt='valmologo' className='md:h-12 md:w-auto w-[190px]'></img>
 
                     <div className='w-full md:w-[25%] flex flex-col justify-center md:ml-8'>
-                        <h2 className='text-gray-200 text-[18px] mb-1'>Fashnear Technologies Private Limited</h2>
+                        <h2 className='text-gray-200 text-[18px] mb-1'>VALMO TRANSPORTATION PRIVATE LIMITED</h2>
                         <div className='flex gap-2'>
                             <MapPin className='w-32' />
                             <p className='text-[13px]'>
-                                Fashnear Technologies Private Limited ,
-                                CIN: U74900KA2015PTC082263
-                                3rd Floor, Wing-E, Helios Business Park,Kadubeesanahalli Village, Varthur Hobli, Outer Ring Road Bellandur, Bangalore, Bangalore South, Karnataka, India, 560103
+                                VALMO TRANSPORTATION PRIVATE LIMITED ,
+                                CIN: U49230KA2026PTC214990
+                                Registered Address: 11th Floor, Wing - E, Helios Business Park, Kadubeesanahalli Village, Varthur Hobli, Outer Ring Road, Bellandur, Bangalore, Bangalore South, Karnataka, India, 560103
                             </p>
                         </div>
                     </div>
 
                     <div className='items-center w-full md:w-[25%]'>
                         <Mail className='size-6 mr-2' />
-                        <div className='text-[14px] break-words'> hello@valmo.in 
+                        <div className='text-[14px] break-words'> cs@meesho.com 
                         </div>
                     </div>
 
